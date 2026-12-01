@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join PMI Community | Public Media Infrastructure</title>
+  <meta name="description" content="Request access to the PMI Community Slack workspace.">
+  <link rel="icon" href="https://publicmedia.tech/wp-content/uploads/2025/10/cropped-web-app-manifest-512x512-1-270x270.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #364256;
+      --gold: #D4AF37;
+      --copper: #B87333;
+      --text: #555555;
+      --muted: #777777;
+      --rule: #ECE3C6;
+      --panel: #FAF8F3;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body {
+      background: #fff;
+      color: var(--text);
+      font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+    }
+    a { color: var(--copper); text-decoration: none; }
+    a:hover { color: var(--gold); }
+    .wrap { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+    /* Header */
+    header { border-bottom: 1px solid var(--rule); }
+    header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 12px; padding-bottom: 12px; }
+    .logo img { display: block; height: 40px; width: auto; }
+    nav { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 14px; font-weight: 500; }
+
+    /* Main: text left, form right */
+    main { min-height: 0; }
+    main .wrap {
+      height: 100%;
+      display: grid;
+      grid-template-columns: minmax(260px, 340px) 1fr;
+      gap: 32px;
+      padding-top: 20px; padding-bottom: 20px;
+    }
+    .intro { align-self: center; }
+    .eyebrow {
+      color: var(--gold); font-size: 12px; font-weight: 700;
+      letter-spacing: .14em; text-transform: uppercase; margin: 0 0 8px;
+    }
+    h1 { color: var(--navy); font-weight: 500; font-size: 30px; line-height: 1.15; margin: 0 0 12px; }
+    .lede { margin: 0 0 20px; }
+    .steps { list-style: none; padding: 0; margin: 0; counter-reset: step; border-top: 1px solid var(--rule); }
+    .steps li {
+      counter-increment: step; display: grid; grid-template-columns: 26px 1fr; gap: 12px;
+      align-items: start; padding: 10px 0; border-bottom: 1px solid var(--rule);
+      font-size: 14px; color: var(--muted);
+    }
+    .steps li::before {
+      content: counter(step); display: grid; place-items: center;
+      width: 26px; height: 26px; border-radius: 50%;
+      border: 1.5px solid var(--gold); color: var(--gold); font-weight: 700; font-size: 13px;
+    }
+    .steps strong { display: block; color: var(--navy); font-weight: 500; font-size: 15px; }
+
+    .form-card {
+      min-height: 0; background: var(--panel); border: 1px solid #EFE8D2;
+      border-radius: 10px; padding: 8px; display: flex;
+    }
+    .form-card iframe {
+      flex: 1; width: 100% !important; max-width: none !important;
+      height: 100% !important; max-height: none !important;
+      background: #fff; border-radius: 6px;
+    }
+
+    /* Footer */
+    footer { border-top: 1px solid var(--rule); font-size: 13px; color: var(--muted); }
+    footer .wrap { display: flex; justify-content: space-between; gap: 12px; padding-top: 10px; padding-bottom: 10px; }
+
+    /* Short screens and phones: stack and let the page scroll */
+    @media (max-width: 820px), (max-height: 560px) {
+      html, body { height: auto; }
+      main .wrap { grid-template-columns: 1fr; gap: 20px; }
+      .form-card { padding: 4px; }
+      .form-card iframe { height: 1100px !important; }
+    }
+    @media (max-width: 560px) {
+      header .wrap { flex-direction: column; align-items: flex-start; gap: 8px; }
+      .logo img { height: 34px; }
+      h1 { font-size: 26px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <a class="logo" href="https://publicmedia.tech" aria-label="Public Media Infrastructure home">
+        <img src="https://publicmedia.tech/wp-content/uploads/2026/01/side-dark.png" alt="Public Media Infrastructure">
+      </a>
+      <nav aria-label="Main">
+        <a href="https://publicmedia.tech/about/">About</a>
+        <a href="https://publicmedia.tech/leadership/">Leadership</a>
+        <a href="https://publicmedia.tech/news/">News</a>
+        <a href="https://publicmedia.tech/station-faqs/">Station FAQs</a>
+        <a href="https://publicmedia.tech/contact/">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="intro">
+        <p class="eyebrow">PMI Community</p>
+        <h1>Join the conversation in PMI Community.</h1>
+        <p class="lede">A Slack workspace for people across public media to share ideas, ask questions and work together on what comes next.</p>
+        <ol class="steps">
+          <li><span><strong>Request access</strong>Fill in the short form.</span></li>
+          <li><span><strong>We review</strong>Our team looks over each request.</span></li>
+          <li><span><strong>Get your invite</strong>Once approved, Slack emails you an invite.</span></li>
+        </ol>
+      </section>
+
+      <div class="form-card">
+        <!-- Microsoft Forms embed -->
+        <iframe width="640px" height="480px" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=jaKAQVM5HEuer-JjD2bLt2JSMXkgPChOkuUujindms5UQkNHUEY1NUtXN0oyRUhBR1VUQUlKODgwTC4u&embed=true" frameborder="0" marginwidth="0" marginheight="0" style="border: none; max-width:100%; max-height:100vh" allowfullscreen webkitallowfullscreen mozallowfullscreen msallowfullscreen title="Request access to PMI Community"> </iframe>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Public Media Infrastructure.</span>
+      <a href="https://publicmedia.tech/privacy-policy/">Privacy Policy</a>
+    </div>
+  </footer>
+
+</body>
+</html>
